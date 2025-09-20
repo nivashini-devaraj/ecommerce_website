@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <!--Font Family: ROBOTO-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+   
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-light">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="#">
+				<img src="Images/logo.png" alt="E-Shop">
+			</a>
+
+			<!-- Hamburger toggle for small screens -->
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarRows">
+			<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<!-- Collapsible content -->
+			<div class="collapse navbar-collapse" id="navbarRows">
+
+				<div class="w-100 d-flex flex-column me-5">
+					
+					<ul class="navbar-nav w-100 mb-2 justify-content-center justify-content-lg-end align-items-center align-items-lg-end">
+						<li class="nav-item border-partition"><a class="nav-link" href="about.html">About Us</a></li>
+						<li class="nav-item border-partition"><a class="nav-link" href="contact.html">Contact Us</a></li>
+						<li class="nav-item"><a class="nav-link" href="#">Download App</a></li>
+
+					</ul>
+
+					
+					<ul class="navbar-nav w-100 justify-content-center justify-content-lg-end align-items-center gap-2">
+						<!-- Search form -->
+						<li class="nav-item me-2">
+							<form class="d-flex align-items-center" role="search" id="search-form">
+								<img src="Images/search.png" alt="search">
+								<input class="form-control form-control-sm" type="search" placeholder="Whats on your mind today?">
+								<button class="search-btn">SEARCH</button>
+							</form>
+						</li>
+						<!-- Location -->
+						<li class="nav-item"><a class="nav-link d-flex align-items-center gap-2" href="#">
+							<h5>Share Location</h5><img src="Images/location.png" alt="Wishlist">
+						</a></li>
+						<!-- Notification -->
+						<li class="nav-item"><a class="nav-link" href="#">
+							<img src="Images/notification.png" alt="Notification">
+						</a></li>
+						<!-- Wishlist -->
+						<li class="nav-item"><a class="nav-link" href="#">
+							<img src="Images/whishlist.png" alt="Wishlist">
+						</a></li>
+						<!-- Cart -->
+						<li class="nav-item"><a class="nav-link" href="cart.html">
+							<img src="Images/cart.png" alt="Cart">
+						</a></li>
+
+						<!-- Login -->
+						<li class="nav-item dropdown">
+							<a class="nav-link" href="" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+								<h5>Sign In</h5>
+							</a>
+							<ul class="dropdown-menu dropdown-menu-end">
+								<li class="login-tab" data-bs-toggle="modal" data-bs-target="#loginModal">
+									<div class="dropdown-item">
+									<img src="Images/icons (1).png" alt="Icon">
+									<h6>LOGIN / REGISTER</h6>
+									<img src="Images/arrow.png" alt="Arrow">
+								</div></li>
+								<li><a class="dropdown-item" href="">
+									<img src="Images/icons (2).png" alt="Icon">
+									<h6>My Orders</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+									<img src="Images/icons (3).png" alt="Icon">
+									<h6>My Returns</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+									<img src="Images/whishlist.png" alt="Icon">
+									<h6>Wishlist</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+										<img src="Images/icons (4).png" alt="Icon">
+										<h6>My Profile</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+										<img src="Images/icons (5).png" alt="Icon">
+										<h6>My Chat</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+										<img src="Images/icons (6).png" alt="Icon">
+										<h6>My CluesBucks</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+										<img src="Images/icons (6).png" alt="Icon">
+										<h6>My CluesBucks+</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+										<img src="Images/icons (7).png" alt="Icon">
+										<h6>My Feedback</h6>
+								</a></li>
+								<li><a class="dropdown-item" href="">
+										<img src="Images/icons (8).png" alt="Icon">
+										<h6>Help & Support</h6>
+								</a></li>
+							</ul>
+						</li>     
+					</ul>
+				</div>
+			</div>
+		</div>
+	</nav>
+
+	<!-- User Option Modal -->
+	<div class="modal fade" id="loginModal" tabindex="-1">
+		<div class="modal-dialog modal-lg modal-fullscreen-sm-down">
+			<div class="modal-content bgcolormodal">
+			<div class="modal-header">				
+			</div>
+			<div class="modal-body signin-container-wrapper">
+				<div class="sigin-features-container">
+					<img src="Images/sigin-icon (1).png">
+					<h4>Loyalty Points</h4>
+					<p>Earn CluesBucks on prepaid orders</p>
+					<img src="Images/sigin-icon (2).png">
+					<h4>Instant Checkout</h4>
+					<p>Hassle-Free Payment Everytime</p>
+					<img src="Images/sigin-icon (3).png">
+					<h4>Exclusive Offers</h4>
+					<p>For special offers & value deals</p>
+				</div>
+				<div class="signin-container">
+					<div class="tabs">
+					<div class="tab active" id="signin-tab">Log In</div>
+					<div class="tab" id="signup-tab">Register</div>
+					</div>
+
+					<!-- Sign In Form -->
+					<form class="form active" id="signin-form">
+					<input type="email" placeholder="Enter Email" required>
+					<input type="number" placeholder="Enter Mobile Number" required>
+					<input type="password" placeholder="Enter Password" required>
+					<div class="btn-wrapper">
+						<button type="submit" class="signin-btn">Sign In</button>
+					</div>
+					
+					</form>
+
+					<!-- Sign Up Form -->
+					<form class="form" id="signup-form">			
+					<div class="btn-wrapper">
+						<input type="text" placeholder="Enter Your Mob No or Email Id" required>
+						<button type="submit" class="register-btn">LOGIN VIA OTP</button>
+						<h5>OR</h5>
+						<h5><img src="Images/google.png"> LOGIN WITH GOOGLE ACCOUNT</h5>
+					</div>					
+					</form>
+				</div>
+			</div>
+			<div class="modal-footer">                            
+			</div>
+			</div>
+		</div>
+	</div> 
+
+
+	<ul class="catgories-container">
+		<li><img src="Images/image 1dd.png"></li>
+
+		<li class="dropdown">
+			<span class="" id="dropdown1" role="button" data-bs-toggle="dropdown"
+			 aria-expanded="false">MOBILES & MORE</span>
+			<div class="dropdown-menu" aria-labelledby="dropdown1">		
+				<div class="dropdown-item categories-dropdown-container">
+					<div>
+						<a href="mobiles.html"><h6>Smartphones & Tablets</h6></a>
+						<p>I KALL</p><p>Mi</p> <p>Realme</p> <p>Samsung</p>
+						<p>Vivo</p><p>Oppo</p><p>Apple</p><p>Tecno</p><p>Infinix</p>
+						<p>Micromax</p><p>Refurbished Smartphones</p><p>Refurbished Feature Phones</p>
+					</div>					
+					<div>
+						<h6>Feature Phones</h6>
+						<p>Micromax</p> <p>I KALL</p> <p>Nokia</p> <p>MTR</p> 
+						<p>Heemax</p> <p>Karbonn</p> <p>Kechaoda</p> <p>Gfive</p> 
+						<p>Blackbear</p> <p>Samsung</p> <p>Gaming Consoles</p> <p>Gaming Titles</p> 
+						<p>Gaming Accessories</p> 
+					</div>
+					<div>
+						<h6>Bestsellers in Accessories</h6>
+						<p>Top Rated Accessories</p> <p>Combos</p> 
+						<p>Power Banks</p> <p>Cases & Covers</p> 
+						<p>Mobile Holders</p> <p>Cables</p> <p>Adapter & Chargers</p> 
+						<p>Selfie Sticks</p> 
+						<p>Storage Devices</p> <p>Memory Cards</p> 
+						<p>Pen Drives</p> <p>External Hard disks</p>
+					</div>
+					<div>
+						<h6>Branded Accessories</h6>
+						<p>Foxin</p> <p>Gionee</p> <p>AXL</p> <p>Hammer</p> 
+						<p>Lenovo</p> <p>Zebronics</p> <p>Hi-Plus</p> <p>Syska</p> 
+						<p>Tecsox</p>
+					</div>					
+					<div>
+						<h6>Audio Store</h6>
+						<p>Headphones & Earphones</p> <p>Bluetooth Earphones</p>
+						<p>Bluetooth Speakers</p> <p>Laptops</p> 
+						<p>HP</p> <p>Lenovo</p> <p>Asus</p> <p>Acer</p> 
+						<p>Coconics</p> <p>Refurbished Laptops</p> 
+						<p>Laptop Accessories</p> <p>Mouse</p> 
+						<p>Keyboards</p> <p>Laptop Bags</p> <p>Laptop Skins</p>
+						<p>Printers</p>						
+					</div>
+				</div>
+			</div>
+		</li>
+		
+		<li class="dropdown">
+			<span class="" id="dropdown2" role="button" 
+			data-bs-toggle="dropdown">MEN</span>
+			<div class="dropdown-menu" aria-labelledby="dropdown2">		
+				<div class="dropdown-item categories-dropdown-container2">
+					<div>
+						<h6>Men's Clothing</h6>
+						<p>T-shirt</p> <p>Shirt</p> <p>Jeans</p> <p>Cargos</p> 
+						<p>Trousers</p> <p>Track Pants</p> <p>Shorts & 3/4th</p>
+						<p>Jackets</p> 
+						<p>Ethnic Wear</p> <p>Winter wear</p> <p>Inner & Sleepwear</p>
+						<p>29K Store</p> 
+						<p>Sportswear</p> <p>Footwear</p>
+					</div>
+					<div>
+						<h6>Speciality Footwear</h6>
+						<p>Shoe Care Kit & Accessories</p> 
+						<p>Shoe Care Kit & Accessories</p> 
+						<p>Top Selling Brands</p> 						
+						<h6>Men's Watches</h6>
+						<p>Watch Combos</p> <p>Couple Watches</p> 
+						<p>Fastrack, Sonata & More</p> <p>Budget Watches</p> 
+						<p>Smart Watches</p> <p>Men's Jewellery</p> 
+						<p>Fashion Jewellery</p> 
+					</div>
+					<div>
+						<h6>Grooming</h6>
+						<p>Beard & Moustache Care</p> 
+						<p>Men's Shaving</p> <p>Grooming Appliances</p> 
+						<p>Bath Essentials</p> 
+						<p>Oral Care</p> <p>Skin Care</p> <p>Hair Care</p> 
+						<p>Eyewear</p> 
+						<p>Sunglasses</p> <p>Spectacle Frames</p> 
+					</div>
+					<div>
+						<h6>Fashion Accessories</h6>
+						<p>Wallets</p> <p>Belts</p> <p>Socks</p> <p>Caps</p> 
+						<p>Winter Accessories</p> 
+						<p>Men's Accessories Gift Sets</p>
+						<p>Bags & luggage</p> <p>Backpacks & Laptop Bags</p> 
+						<p>Gym Bags</p> <p>Trolleys & Duffle Bags</p> 
+						<p>Travel Accessories</p> <p>Messenger Bags</p> 
+					</div>
+				</div>
+			</div>
+		</li>
+		
+		<li class="dropdown">
+			<span class="" id="dropdown3" role="button" 
+			data-bs-toggle="dropdown">WOMEN</span>
+			<div class="dropdown-menu" aria-labelledby="dropdown3">		
+				<div class="dropdown-item categories-dropdown-container">
+					<div>		
+						<h6>Ethnic Wear</h6>
+						<p>Sarees</p> <p>Kurtas & Kurtis</p> 
+						<p>Lehengas & Party Gowns</p> <p>Dress Material</p> 
+						<p>Leggings & Churidar</p> <p>Meia Store</p> 
+						<p>Western Wear</p> <p>Tops & Tees</p> 
+						<p>Dresses</p> <p>Jeans & Jeggings</p> 
+						<p>Pants & Trousers</p> <p>Skirts</p> 
+						<p>Code Yellow Store</p> <p>Lingerie</p>
+					</div>
+					<div>
+						<h6>Footwear</h6>
+						<p>Casual Shoes</p> <p>Flats & Sandals</p> 
+						<p>Women's Heels & Pumps</p> <p>Women Sports Shoes</p> 
+						<p>Wedges</p> 
+						<h6>Women's Bellies</h6>
+						<p>Flip Flops & Slippers</p> <p>All Jewellery</p> 
+						<p>Fashion Jewellery</p> <p>Pendant & Necklace Sets</p>
+						<p>Mangalsutra & Bangles</p> 
+					</div>
+					<div>
+						<h6>Women's Watches</h6>
+						<p>Casual Wear Watches</p> <p>Office Wear Watches</p> 
+						<p>Branded Watches</p> <p>Budget Watches</p> 
+						<p>Couple Watches</p> <p>Beauty & Perfumes</p> 
+						<h6>Skin Care</h6>
+						<p>Make-Up</p> <p>Hair Care</p> 
+						<p>Personal Care & Grooming</p> 
+					</div>
+					<div>
+						<h6>Beauty Accessories</h6>
+						<p>Grooming Appliances</p> <p>Bath Essentials</p> 
+						<p>Oral Care</p> <p>Women Hygiene</p> 
+						<p>Fashion Accessories</p> <p>Socks & Stockings</p> 
+						<h6>Hair Accessories</h6>
+						<p>Scarves & Stoles</p> <p>Belts</p> 
+						<p>Handkerchiefs</p> <p>Shawls</p> 
+						<h6>Bags & luggage</h6>						
+					</div>
+				</div>
+			</div>
+		</li>
+		<li>HOME & KITCHEN</li>
+		<li>APPLIANCES</li>
+		<li>SPORTS & MORE</li>
+		<li>ESSENTIALS</li>
+		<li>OFFERS</li>
+		<li>GLOBAL SHIPPING</li>
+	</ul>
+
+	<div class="about-bg-color">
+		<h4 class="m-4 greytext">Home>About Us</h4>
+		<img src="Images/about-heroimg.png" alt="hero image" class="about-hero-img">
+		<div class="about-row-container border-horizontal">
+			<div class="facebook-image-container">
+				<div class="about-row-inner-container">
+					<img src="Images/image 17.png">
+					<img src="Images/image 18.png">
+					<img src="Images/image 20.png">
+					<img src="Images/image 18.png">
+					<img src="Images/image 20.png">
+					<img src="Images/image 18.png">			
+				</div>
+				<div class="fb-words">
+					<h6>Launched in 2011</h6>
+					<h6>E-Shop Started via facebook with team size 5</h6>
+				</div>
+			</div>
+			<div class="main-image-wrapper">
+				<div class="man-image-container">
+					<img src="Images/image 22.png" class="man-img1">
+					<img src="Images/image 22.png" class="man-img2">
+					<img src="Images/image 22.png" class="man-img3">
+					<img src="Images/image 22.png" class="man-img4">
+					<img src="Images/image 22.png" class="man-img5">
+					<img src="Images/image 22.png" class="man-img6">
+				</div>
+				<div class="teamwords">
+					<h6>Current Team size is 700 + employees & Growing</h6>
+				</div>
+				<div class="team-inner-row">
+					<div class="team-inner-column">
+						<h6>700+</h6>
+						<h6>year 2019</h6>
+					</div>
+					<h6><<<<<<<<<<<<<<<<<</h6>
+					<div class="team-inner-column">
+						<h6>5</h6>
+						<h6>year 2011</h6>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="about-details-container border-horizontal">
+			<img src="Images/logo.png">
+			<h5>WHERE REAL INDIA SHOPS</h5>
+			<img src="Images/Group 94.png" class="about-details-containerimg">
+			<img src="Images/image 35.png" class="about-details-containerimg">
+		</div>
+
+		<div class="about-prod-details border-horizontal">
+			<img src="Images/image 36.png" class="dotted-line-seperator">
+			<img src="Images/image 37.png">
+		</div>
+		
+
+		<h4 class="m-4 text-center">MERCHANDISING PROPERTIES</h4>
+		<div class="merchandising-container">
+			<img src="Images/image 38.png">
+			<img src="Images/image 39.png">
+
+			<img src="Images/image 40.png">
+			<img src="Images/image 41.png">
+		</div>
+	</div>
+    <h3 class="m-4 text-center">BRAND OF TRUST</h3>
+
+	<div class="trustcontainer white-bottom-border">
+		<div class="trustcontainer-items">
+			<img src="Images/trust (1).png" alt="icon">
+			<h2>GREAT SELECTION</h2>
+		</div>
+		<div class="trustcontainer-items white-side-border">
+			<img src="Images/trust (2).png" alt="icon">
+			<h2>LOW PRIZE</h2>
+		</div>
+		<div class="trustcontainer-items white-side-border">
+			<img src="Images/trust (3).png" alt="icon">
+			<h2>SPEED DELIVERY</h2>
+		</div>
+
+	</div>
+
+
+	<div class="shoper-central-container white-bottom-border">
+		<div class="shoper-central-container-item">
+			<h6>Shopper Central</h6>
+			<p>Easy Returns & Replacement</p>  <p>Sign In/Register</p>  
+			<p>Our Policies</p>  <p>CluesBucks</p>  
+			<p>Payment Options</p>  <p>ShopClues Surety</p>  
+			<p>FAQs (Help)</p>  <p>Service Centers</p>  
+			<p>User Agreement</p>
+		</div>
+		<div class="shoper-central-container-item">
+			<h6>Merchant Central</h6>
+			<p>Merchant Panel</p>  <p>How To Sell</p>  
+			<p>Commission Structure</p>  <p>Fullfillment Policy</p>  
+			<p>Policies & Rules</p>  <p>User Agreement</p>  
+			<p>Testimonials</p>  <p>Seller Summit</p>  
+			<p>Merchant Blog</p>  <p>Developer Resources</p>  
+		</div>
+		<div class="shoper-central-container-item">
+			<h6>About Us</h6>
+			<p>History</p>  <p>In the News</p>  
+			<p>Awards</p>  <p>Careers</p>  
+			<p>Blog</p> 
+		</div>
+		<div class="shoper-central-container-item">
+			<h6>Contact Us</h6>
+			<p>Merchant Support</p>  <p>Bulk Orders</p>  
+			<p>Press</p>  
+		</div>
+	</div>
+
+
+	<div class="keep-in-touch-wrapper">
+		<div class="keep-in-touch-item">
+			<h4>KEEP IN TOUCH</h4>
+			<div  class="socialicon"> 
+                <a href="https://www.instagram.com/" target="_blank" ><img src="images/social (3).png" alt="Instagram"></a>
+                <a href="https://x.com/" target="_blank" ><img src="images/social (2).png" alt="Whatsapp"></a>
+				<a href="https://www.facebook.com/" target="_blank"><img src="images/social (1).png" alt="Meta"></a>
+			</div>	
+		</div>
+		<div class="keep-in-touch-item">
+			<h4>100% Secure and Trusted Payment</h4>
+			<img src="Images/pay.png" alt="Payment Options" class="keep-in-touch-item-img">
+		</div>
+	</div>
+
+
+	<div class="m-4">
+		<p>Online Shopping in India @www.ShopClues.com</p>
+		<p>India's Asli Online Shopping Hub - www.ShopClues.com</p>
+		<p>Back in 2011, when people were hopping from one Store to another for best bargains 
+			on an overall household's monthly bill, ShopClues was being developed as a 
+			budget-friendly online bazaar in India. www.ShopClues.com was then given a 
+			shape and strategy in 2012 as India's First & Largest Fully Managed Marketplace.</p>
+		<p>Ting se Leke Tong - with Aflatooni Products!</p>
+		<p>'What you Think is What you Get' isn't just a saying at ShopClues. With 
+			over 2.8 crore products, you can get just about everything that you 
+			can imagine at ShopClues. From usual products in Electronics, Fashion, 
+			Home & Kitchen, to unusual products like cow dung cakes, Knife Sharpeners, 
+			etc., ShopClues tops in everything. So, you see what we mean when we say 
+			Aflatooni Products! ShopClues has revolutionized the conceptual Online 
+			Shopping in India with initiatives such as Ghar Wapsi Sale, 
+			Bigger than the Biggest Thank You Sale, #EkZeroKum Sale etc. 
+			Amongst many other shopping sites, ShopClues is the leader in 
+			unstructured categories like Daily Utilities, Garden Needs, Hardware, 
+			Kitchen Storage, and others.</p>
+		<p>Believable Shopping @ Unbelievable Prices</p>
+		<p>Every day, ShopClues delights millions of discount-hunters with Paisa-Vasool Shopping 
+			Experience with prices as low as Re.1. We are the first ones to introduce the 
+			idea of 'Sab Kuch Wholesale Ke Rate Par' on an online platform with shopping 
+			options to both wholesale as well as retail seekers.</p>
+		<p>Experiencing the neighbourhood Local Bazaar</p>
+		<p>ShopClues brings the experience of India's Flea Markets online, in the form of its 
+			weekly properties - Sunday Flea Market, Refreshing Monday Sale, Triple Value 
+			Friday Sale, and Wednesday Brand Bazaar. Another property capturing the essence 
+			of regional Indian shopping is called NRH (National Regional Heritage), 
+			which gives a sneak-peek into India's Cultural Gullies at very reasonable prices. 
+			These online markets showcase products with range so wide, and prices so low, that 
+			they beat the offline neighbourhood markets of India. The concept especially works 
+			incredibly well with the middle class population habituated in tier 2 & 3 cities.</p>
+		<p>An Online Selling Space for SME Merchants</p>
+		<p>Working as a marketplace, ShopClues has been well-supported by a bourgeoning community 
+			of certified merchants in India. Unlike various other online shopping sites, ShopClues 
+			has achieved the largest merchant base of over 3.5 Lakhs. This online shopping website 
+			is creating history by empowering local and regional merchants, primarily from Tier 
+			2 & 3 cities and making them a national enterprise at ShopClues.</p>
+		<p>ShopClues Surety</p>
+		<p>The ShopClues Surety Program, was launched in order to ensure a hassle free shopping 
+			experience for its customers. This premium service is in addition to the ShopClues 
+			Buyer Protection program which ensures an extensive 5 point quality check of the 
+			products in order to give Customers a seamless shopping experience. In order to 
+			make it user-friendly, the platform marks out the rating of the products classified into
+			'Best Buy', 'Great Buy', 'Value Buy' or 'Brand Authorized'. This allows the customer 
+			to make an optimal purchase decision while shopping on the platform.</p>
+		<p>ShopClues VIP Club</p>
+		<p>Get Rewards Every time you Shop! Join the VIP Club and Get 5% Cashback on Every Order. 
+			That's not all! With Free Membership, No Hidden Costs & No Registration Procedures, 
+			get Exclusive Benefits on Grofers, Lenskart, Food Panda & Hi Care Pest Control Services.
+			Join the Club Now</p>
+	</div>
+
+	<footer>
+		<div class="footer-inner-container">
+			<p>Privacy Policy</p>
+			<p>User Agreement</p>
+			<p>Notes to Security Practices</p>
+			<p>Compliance </p>
+			<p>Wall of Fame</p>
+		</div>
+		<div class="footer-inner-container">
+			<p>Copyright © 2011-2025 Clues Network Pvt. Ltd. </p>
+			<img src="Images/logo.png">
+		</div>		
+	</footer>
+
+	<!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
